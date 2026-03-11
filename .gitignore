@@ -1,0 +1,7 @@
+﻿node_modules
+src
+.github
+package.json
+vite.config.js
+package-lock.json
+dist
